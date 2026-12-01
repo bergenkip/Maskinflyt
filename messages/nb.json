@@ -1118,7 +1118,7 @@
           "title": "Leverandører",
           "body": [
             "Supabase: database, innlogging og filer. Lagret i Stockholm, Sverige.",
-            "Vercel: drift av nettsiden. Serverfunksjonene kjører i Stockholm, Sverige.",
+            "Vercel: drift av nettsiden. Serverfunksjonene kjører i Stockholm, Sverige. Vercel Web Analytics teller også anonyme sidevisninger (side, land, nettleser og hvor besøket kom fra), uten informasjonskapsler og uten å lagre IP-adressen.",
             "Resend: sending av e-post, i EUs region.",
             "Stripe: betaling med kort for abonnementet og kvitteringer.",
             "Alle fire er amerikanske selskaper. Opplysningene lagres i EU/EØS, men leverandøren kan i enkelte tilfeller få tilgang fra USA. Slik overføring bygger på EUs standardkontraktsbestemmelser eller EU–US Data Privacy Framework."

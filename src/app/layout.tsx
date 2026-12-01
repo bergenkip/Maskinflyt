@@ -3,6 +3,7 @@ import { Geist_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { cookies } from "next/headers";
 import { getLocale, getTranslations } from "next-intl/server";
+import { SiteAnalytics } from "@/components/site-analytics";
 import { SITE_NAME, SITE_URL, isIndexable, ogLocale } from "@/lib/site";
 import { THEME_COOKIE, resolveTheme, themeColors } from "@/lib/theme";
 import "./globals.css";
@@ -68,6 +69,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="flex min-h-full flex-col font-sans">
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <SiteAnalytics />
       </body>
     </html>
   );

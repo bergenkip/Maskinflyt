@@ -10,7 +10,7 @@ export const COMPANY: Company = {
 };
 
 // The date shown as "last updated". Change it whenever the texts change.
-export const LEGAL_UPDATED = "2026-11-23";
+export const LEGAL_UPDATED = "2026-12-01";
 
 export type LegalSection = { title: string; body: string[] };
 
