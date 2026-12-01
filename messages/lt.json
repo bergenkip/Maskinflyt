@@ -1118,7 +1118,7 @@
           "title": "Tiekėjai",
           "body": [
             "Supabase: duomenų bazė, prisijungimas ir failai. Saugoma Stokholme, Švedijoje.",
-            "Vercel: svetainės veikimas. Serverio funkcijos veikia Stokholme, Švedijoje.",
+            "Vercel: svetainės veikimas. Serverio funkcijos veikia Stokholme, Švedijoje. Vercel Web Analytics taip pat skaičiuoja anoniminius puslapių peržiūrėjimus (puslapis, šalis, naršyklė ir iš kur atėjo lankytojas), be slapukų ir nesaugodama IP adreso.",
             "Resend: el. laiškų siuntimas, ES regione.",
             "Stripe: prenumeratos mokėjimai kortele ir kvitai.",
             "Visi keturi yra JAV įmonės. Duomenys saugomi ES/EEE, bet tiekėjas kai kuriais atvejais gali juos pasiekti iš JAV. Toks perdavimas grindžiamas ES standartinėmis sutarčių sąlygomis arba ES ir JAV duomenų privatumo sistema."

@@ -1118,7 +1118,7 @@
           "title": "Providers",
           "body": [
             "Supabase: database, sign-in and files. Stored in Stockholm, Sweden.",
-            "Vercel: runs the website. Server functions run in Stockholm, Sweden.",
+            "Vercel: runs the website. Server functions run in Stockholm, Sweden. Vercel Web Analytics also counts anonymous page views (page, country, browser and where the visit came from), without cookies and without storing the IP address.",
             "Resend: sends e-mail, in its EU region.",
             "Stripe: card payments for the subscription, and receipts.",
             "All four are US companies. The data is stored in the EU/EEA, but a provider may in some cases access it from the US. Such transfers rely on the EU Standard Contractual Clauses or the EU–US Data Privacy Framework."
