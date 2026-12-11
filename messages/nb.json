@@ -2519,6 +2519,373 @@
           "a": "Pauser trekkes fra arbeidet tid. I MaskinGo trekkes pausen først fra timene med vanlig pris."
         }
       ]
+    },
+    "creditNote": {
+      "navName": "Kreditnota",
+      "metaTitle": "Kreditnota: slik retter du en feil faktura · MaskinGo",
+      "metaDescription": "Når trenger du kreditnota, hva sier bokføringsforskriften, og hvordan retter du en faktura med feil timer, pris eller kunde? Med eksempel.",
+      "summary": "Slik retter du en sendt faktura med kreditnota og ny faktura.",
+      "title": "Kreditnota: slik retter du en feil faktura",
+      "lead": "En sendt faktura kan ikke endres eller slettes. Er det feil i den, lager du en kreditnota og eventuelt en ny faktura. Her er reglene og fremgangsmåten.",
+      "sections": [
+        {
+          "heading": "Hva er en kreditnota?",
+          "body": [
+            "En kreditnota er en faktura med negative beløp. Den opphever hele eller deler av en faktura som allerede er sendt. Kunden skylder da bare det som står igjen.",
+            "Kreditnotaen er selv et salgsdokument. Den får eget nummer og egen dato, og den tas vare på like lenge som fakturaen."
+          ]
+        },
+        {
+          "heading": "Når trenger du en kreditnota?",
+          "list": [
+            "Feil antall timer eller feil timepris",
+            "Fakturaen gikk til feil kunde eller feil org.nr.",
+            "En jobb ble fakturert to ganger",
+            "Du gir avslag eller rabatt etter en klage",
+            "Kunden skal ikke betale for jobben likevel"
+          ]
+        },
+        {
+          "heading": "Hva sier reglene?",
+          "body": [
+            "Salgsdokumenter skal ha nummer i en kontrollerbar sekvens (bokføringsforskriften § 5-1-3). Derfor kan du ikke slette en sendt faktura, gi nummeret til en annen faktura eller rette tallene i den.",
+            "Utsteder du en ny faktura som skal erstatte en faktura som allerede er sendt, skal du også utstede en kreditnota som reverserer den opprinnelige (bokføringsforskriften § 5-2-7)."
+          ]
+        },
+        {
+          "heading": "Hva bør stå på kreditnotaen?",
+          "body": [
+            "Kreditnotaen er et salgsdokument, så de samme opplysningene som på en faktura skal være med. Ta i tillegg med hvilken faktura den gjelder, så kunden og regnskapsføreren ser sammenhengen."
+          ],
+          "list": [
+            "Ordet «Kreditnota», nummer og dato",
+            "Selger og kjøper, som på fakturaen",
+            "Nummeret på fakturaen som krediteres",
+            "Hva som krediteres og hvorfor, for eksempel «Feil antall timer»",
+            "Beløp eks. mva., mva. og totalbeløp, med minus foran"
+          ]
+        },
+        {
+          "heading": "Eksempel: feil antall timer",
+          "body": [
+            "Faktura 1042 ble sendt med 6 timer kranbil à 1 500 kr. Riktig var 5 timer. Prisene er bare et eksempel."
+          ],
+          "table": {
+            "caption": "Kreditnota og ny faktura for faktura 1042",
+            "head": [
+              "Dokument",
+              "Linje",
+              "Eks. mva.",
+              "Inkl. 25 % mva."
+            ],
+            "rows": [
+              [
+                "Faktura 1042",
+                "6 t × 1 500 kr",
+                "9 000 kr",
+                "11 250 kr"
+              ],
+              [
+                "Kreditnota 1043",
+                "Krediterer faktura 1042",
+                "−9 000 kr",
+                "−11 250 kr"
+              ],
+              [
+                "Faktura 1044",
+                "5 t × 1 500 kr",
+                "7 500 kr",
+                "9 375 kr"
+              ]
+            ]
+          },
+          "after": [
+            "Kunden betaler 9 375 kr. Har kunden allerede betalt faktura 1042, skylder du kunden 1 875 kr, som du betaler tilbake eller trekker fra neste faktura etter avtale."
+          ]
+        },
+        {
+          "heading": "Slik gjør MaskinGo det",
+          "body": [
+            "En utstedt faktura er låst. Trykker du Krediter faktura og skriver hvorfor, lager MaskinGo en kreditnota som opphever hele fakturaen med de samme beløpene, negative. Den får neste nummer i samme serie, uten hull. Deretter åpnes oppdraget igjen, så du retter utkastet og utsteder en ny faktura. Kreditnotaen sendes til kunden først når du trykker Send.",
+            "Delvis kreditering, for eksempel et avslag på 10 %, gjøres ikke i MaskinGo i dag. Da krediterer du hele fakturaen og utsteder en ny med riktig beløp."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kan jeg bare slette fakturaen og lage en ny?",
+          "a": "Nei, ikke etter at den er sendt. Nummerserien skal kunne kontrolleres, og den opprinnelige fakturaen skal tas vare på. Feil rettes med kreditnota."
+        },
+        {
+          "q": "Får kreditnotaen eget nummer?",
+          "a": "Ja. Den er et eget salgsdokument med nummer og dato. I MaskinGo får den neste nummer i samme serie som fakturaene."
+        },
+        {
+          "q": "Må jeg sende kreditnotaen til kunden?",
+          "a": "Ja, kunden trenger den for sitt regnskap. I MaskinGo sendes den som PDF på e-post når du trykker Send kreditnota."
+        }
+      ]
+    },
+    "workOrder": {
+      "navName": "Arbeidsordre",
+      "metaTitle": "Arbeidsordre for maskinjobb: dette bør stå med · MaskinGo",
+      "metaDescription": "En god arbeidsordre for graving, kranbil og transport: hva som bør stå med, hvordan du skriver ned tilleggsarbeid, og hvorfor signaturen sparer deg for krangel.",
+      "summary": "Hva en arbeidsordre for graving, kranbil og transport bør inneholde.",
+      "title": "Arbeidsordre for maskinjobb: dette bør stå med",
+      "lead": "Arbeidsordren forteller føreren hva som skal gjøres, og er dokumentasjonen når fakturaen skal lages. Her er det som bør stå med, og det som oftest mangler.",
+      "sections": [
+        {
+          "heading": "Hva er en arbeidsordre?",
+          "body": [
+            "En arbeidsordre er beskjeden fra kontoret til føreren: hvem jobben er for, hvor, når, med hvilken maskin og hva som skal gjøres. Når jobben er ferdig, viser den hva som faktisk ble gjort.",
+            "Uten arbeidsordre ligger avtalen i en telefonsamtale eller en SMS. Da er det vanskelig å vise kunden hva som ble avtalt når fakturaen kommer."
+          ]
+        },
+        {
+          "heading": "Dette bør stå med",
+          "list": [
+            "Kunde, og kundens bestillingsnummer eller referanse hvis de har det",
+            "Adresse for jobben, og hvor maskinen skal stå",
+            "Kontaktperson på stedet med telefonnummer",
+            "Dato og oppmøtetid, og omtrent hvor lenge jobben varer",
+            "Hvilken maskin eller bil, og hvem som kjører",
+            "Hva som skal gjøres, så konkret som mulig",
+            "Avtalt pris: timepris, minstetid og tillegg"
+          ]
+        },
+        {
+          "heading": "Før graving og løft",
+          "body": [
+            "Skriv på arbeidsordren hvem som har ansvaret for det som må være klart før maskinen kommer. Da slipper føreren å vente, og kunden vet hva som er avtalt."
+          ],
+          "list": [
+            "Er kabler og rør i bakken påvist før graving?",
+            "Er det plass til støttebein, og tåler bakken vekten?",
+            "Må veien sperres, eller trengs det tillatelse fra kommunen?",
+            "Hvem på stedet viser hvor lasten skal?"
+          ]
+        },
+        {
+          "heading": "Tilleggsarbeid underveis",
+          "body": [
+            "Ber kunden om mer enn det som står på arbeidsordren, skriv det ned med en gang: hva, hvor lenge og hvem som ba om det. Ta et bilde hvis det hjelper. En kort notis på stedet er mye lettere å fakturere enn en diskusjon tre uker senere."
+          ]
+        },
+        {
+          "heading": "Signatur når jobben er ferdig",
+          "body": [
+            "La kunden eller kontaktpersonen se over tiden og det som ble gjort, og signere før føreren drar. Med signatur og bilder kommer det sjelden spørsmål om fakturaen."
+          ]
+        },
+        {
+          "heading": "Slik gjør MaskinGo det",
+          "body": [
+            "Hvert oppdrag har kunde, adresse, kontakt på stedet, dato, tid, maskin, fører og hva som skal gjøres, og kundens pris vises på oppdraget. Føreren ser sine oppdrag på mobilen, trykker På vei, Ankommet og Ferdig, tar bilder og lar kunden signere med fingeren. Når tiden er godkjent, blir oppdraget et fakturautkast."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Må arbeidsordren være skriftlig?",
+          "a": "Det er ikke et eget krav i loven, men skriftlig avtale gjør det mye lettere å dokumentere hva som ble bestilt hvis kunden klager på fakturaen."
+        },
+        {
+          "q": "Hva er forskjellen på arbeidsordre og ordrebekreftelse?",
+          "a": "Ordrebekreftelsen sendes til kunden og bekrefter bestillingen og prisen. Arbeidsordren er den interne beskjeden til føreren om hva som skal gjøres."
+        },
+        {
+          "q": "Kan kunden signere på mobilen?",
+          "a": "Ja. I MaskinGo signerer kunden med fingeren på førerens mobil, og signaturen lagres på oppdraget."
+        }
+      ]
+    },
+    "hourlyRate": {
+      "navName": "Timepris for maskin",
+      "metaTitle": "Timepris for gravemaskin og kranbil: slik regner du · MaskinGo",
+      "metaDescription": "Slik regner du ut timeprisen for gravemaskin, kranbil eller lastebil: kapital, drivstoff, fører, vedlikehold og fortjeneste, med regneeksempel.",
+      "summary": "Regn ut hva en maskintime må koste, med eksempel.",
+      "title": "Timepris for gravemaskin og kranbil: slik regner du",
+      "lead": "Mange setter timeprisen etter hva konkurrenten tar. Men bare du vet hva din maskin koster. Her er en enkel måte å regne ut timeprisen på.",
+      "sections": [
+        {
+          "heading": "Fem deler av timeprisen",
+          "list": [
+            "Kapital: verditap på maskinen og renter på pengene som er bundet i den",
+            "Faste kostnader: forsikring, avgifter, kontroller",
+            "Vedlikehold og reparasjoner",
+            "Drift: drivstoff, AdBlue, olje og slitedeler per time",
+            "Fører: lønn og alt som kommer i tillegg til lønnen"
+          ],
+          "after": [
+            "Til slutt legger du på administrasjon og fortjeneste."
+          ]
+        },
+        {
+          "heading": "Hvor mange timer kan du fakturere?",
+          "body": [
+            "Dette er tallet som betyr mest. De faste kostnadene skal fordeles på timene du faktisk fakturerer, ikke på timene maskinen står klar. Vær ærlig: vær, sesong, verksted og venting gjør at mange maskiner fakturerer langt færre timer enn et fullt årsverk."
+          ]
+        },
+        {
+          "heading": "Regneeksempel: gravemaskin",
+          "body": [
+            "Alle tall er bare et eksempel. Bruk dine egne fra regnskapet og leasingavtalen. Maskinen koster 1 800 000 kr, skal brukes i 8 år og selges for 400 000 kr. Den fakturerer 1 200 timer i året."
+          ],
+          "table": {
+            "caption": "Kostnad per fakturert time, eks. mva.",
+            "head": [
+              "Post",
+              "Utregning",
+              "Per time"
+            ],
+            "rows": [
+              [
+                "Verditap",
+                "(1 800 000 − 400 000) / 8 år = 175 000 kr / 1 200 t",
+                "145,83 kr"
+              ],
+              [
+                "Renter",
+                "6 % av 1 100 000 kr = 66 000 kr / 1 200 t",
+                "55,00 kr"
+              ],
+              [
+                "Forsikring og avgifter",
+                "30 000 kr / 1 200 t",
+                "25,00 kr"
+              ],
+              [
+                "Vedlikehold",
+                "80 000 kr / 1 200 t",
+                "66,67 kr"
+              ],
+              [
+                "Drivstoff",
+                "12 liter × 15 kr",
+                "180,00 kr"
+              ],
+              [
+                "Fører",
+                "300 kr i lønn + 40 % i tillegg",
+                "420,00 kr"
+              ],
+              [
+                "Administrasjon",
+                "60 000 kr / 1 200 t",
+                "50,00 kr"
+              ],
+              [
+                "Kostnad",
+                "Sum",
+                "942,50 kr"
+              ]
+            ]
+          },
+          "after": [
+            "Rentene regnes av gjennomsnittlig verdi i perioden: (1 800 000 + 400 000) / 2 = 1 100 000 kr. De 40 % på førerens lønn er et anslag for feriepenger, arbeidsgiveravgift, pensjon og forsikring.",
+            "Med 15 % fortjeneste blir timeprisen 942,50 × 1,15 = 1 083,88 kr, rundet opp til 1 090 kr eks. mva."
+          ]
+        },
+        {
+          "heading": "Hva skjer med færre timer?",
+          "body": [
+            "Fakturerer maskinen 900 timer i stedet for 1 200, blir de faste kostnadene per time en tredjedel høyere. I eksempelet stiger kostnaden fra 942,50 kr til 1 056,67 kr per time, og timeprisen med 15 % fortjeneste blir rundt 1 220 kr. Derfor er minstetid og framkjøring viktig å ta betalt for."
+          ]
+        },
+        {
+          "heading": "Slik gjør MaskinGo det",
+          "body": [
+            "Hver maskin og bil har sin egen timepris og minstetid, og en kunde kan ha egen avtalt pris. Når førerens tid er godkjent, regner fakturautkastet ut timer, minstetid og kveldstillegg med riktig pris, så det du har regnet deg fram til, faktisk kommer med på fakturaen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Hva er vanlig timepris for gravemaskin?",
+          "a": "Det varierer mye med maskinstørrelse, område, utstyr og om fører er med. Vi oppgir ikke et tall, fordi en pris som ikke dekker dine egne kostnader, er feil pris for deg. Regn ut din egen og sammenlign med markedet."
+        },
+        {
+          "q": "Skal timeprisen være med eller uten mva.?",
+          "a": "Til bedrifter oppgis timeprisen vanligvis uten mva. Til privatpersoner skal prisen du markedsfører, oppgis med mva."
+        },
+        {
+          "q": "Hvor ofte bør jeg regne ut timeprisen på nytt?",
+          "a": "Minst én gang i året, og når drivstoffpris, renter eller lønn endrer seg mye, eller når du kjøper ny maskin."
+        }
+      ]
+    },
+    "overtime": {
+      "navName": "Overtid for maskinfører",
+      "metaTitle": "Overtid for maskinfører og sjåfør: regler og utregning · MaskinGo",
+      "metaDescription": "Når er det overtid, hvor mye tillegg skal betales, og hvor mye overtid er lov? Arbeidsmiljølovens regler for maskinførere og sjåfører, med regneeksempel.",
+      "summary": "Arbeidsmiljølovens regler om overtid, med regneeksempel.",
+      "title": "Overtid for maskinfører og sjåfør: regler og utregning",
+      "lead": "Lange dager er vanlig i anlegg og transport. Her er hva arbeidsmiljøloven sier om overtid, tillegg og grenser, og hvordan du regner ut lønnen.",
+      "sections": [
+        {
+          "heading": "Når er det overtid?",
+          "body": [
+            "Etter arbeidsmiljøloven er det overtid når du jobber mer enn 9 timer i løpet av 24 timer eller 40 timer i løpet av sju dager (§ 10-4 og § 10-6 andre ledd).",
+            "Mange har avtalt 37,5 timer i uka. Timene mellom 37,5 og 40 kalles ofte merarbeid. Loven krever ikke overtidstillegg for dem, men arbeidsavtalen eller tariffavtalen kan gjøre det. Sjekk hva som står i din avtale."
+          ]
+        },
+        {
+          "heading": "Hvor mye tillegg?",
+          "body": [
+            "For overtid skal det betales et tillegg på minst 40 % av lønnen for tilsvarende arbeid i vanlig arbeidstid (§ 10-6 ellevte ledd). Tariffavtalen kan gi mer. Arbeidsgiver og arbeidstaker kan skriftlig avtale at overtid helt eller delvis tas ut som fri (§ 10-6 tolvte ledd)."
+          ]
+        },
+        {
+          "heading": "Hvor mye overtid er lov?",
+          "list": [
+            "Høyst 10 timer overtid i løpet av sju dager",
+            "Høyst 25 timer i fire sammenhengende uker",
+            "Høyst 200 timer i løpet av 52 uker",
+            "Samlet arbeidstid høyst 13 timer i løpet av 24 timer og 48 timer i løpet av sju dager"
+          ],
+          "after": [
+            "Det er mulig å avtale mer i virksomheter med tariffavtale, eller med tillatelse fra Arbeidstilsynet (§ 10-6). I tillegg skal arbeidstakeren ha minst 11 timer sammenhengende fri i løpet av 24 timer (§ 10-8)."
+          ]
+        },
+        {
+          "heading": "Regneeksempel",
+          "body": [
+            "Timelønn 280 kr. Arbeidsavtalen sier at timer over 7,5 per dag betales med 40 % tillegg. Føreren jobber 10 timer en dag, pausen er trukket fra. Tallene er bare et eksempel."
+          ],
+          "list": [
+            "Vanlig tid: 7,5 t × 280 kr = 2 100 kr",
+            "Overtid: 2,5 t × 392 kr (280 kr + 40 %) = 980 kr",
+            "Sum for dagen: 3 080 kr"
+          ]
+        },
+        {
+          "heading": "Pauser og timelister",
+          "body": [
+            "Jobber du mer enn 5,5 timer, skal du ha minst én pause, til sammen minst en halv time hvis dagen er 8 timer eller mer. Kan du ikke fritt forlate arbeidsplassen i pausen, regnes den som arbeidstid (§ 10-9).",
+            "Arbeidsgiver skal ha en oversikt over hvor mye hver arbeidstaker har jobbet (§ 10-7). For sjåfører på tunge kjøretøy gjelder i tillegg egne regler om kjøre- og hviletid."
+          ]
+        },
+        {
+          "heading": "Slik gjør MaskinGo det",
+          "body": [
+            "Hver ansatt fører timelisten på mobilen og bekrefter den. Du velger om overtid regnes etter antall timer per dag eller etter klokkeslett, med ett eller to nivåer, for eksempel +40 % og +100 %. Regnskapsføreren får timelisten som PDF. MaskinGo regner overtid per dag og passer ikke på ukegrensene i loven for deg."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Er 40 % overtidstillegg et minimum?",
+          "a": "Ja. Arbeidsmiljøloven § 10-6 sier at tillegget skal være minst 40 %. Tariffavtalen eller arbeidsavtalen kan gi mer."
+        },
+        {
+          "q": "Regnes pausen med i arbeidstiden?",
+          "a": "Bare hvis du ikke fritt kan forlate arbeidsplassen i pausen, eller det ikke finnes et tilfredsstillende pauserom (§ 10-9). Ellers trekkes pausen fra."
+        },
+        {
+          "q": "Gjelder reglene for meg som driver eget ENK?",
+          "a": "Nei, arbeidstidsreglene gjelder arbeidstakere. Som innehaver av ENK er du ikke ansatt i egen bedrift, men reglene gjelder for de du ansetter."
+        }
+      ]
     }
   },
   "Workload": {

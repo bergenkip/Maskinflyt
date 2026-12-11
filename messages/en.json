@@ -2519,6 +2519,373 @@
           "a": "Breaks are deducted from the time worked. In MaskinGo the break is deducted from the hours at the ordinary price first."
         }
       ]
+    },
+    "creditNote": {
+      "navName": "Credit note",
+      "metaTitle": "Credit note: how to correct a wrong invoice · MaskinGo",
+      "metaDescription": "When do you need a credit note, what do the Norwegian bookkeeping rules say, and how do you correct an invoice with wrong hours, price or customer? With an example.",
+      "summary": "How to correct a sent invoice with a credit note and a new invoice.",
+      "title": "Credit note: how to correct a wrong invoice",
+      "lead": "A sent invoice cannot be changed or deleted. If it contains a mistake, you issue a credit note and, if needed, a new invoice. Here are the rules and the steps.",
+      "sections": [
+        {
+          "heading": "What is a credit note?",
+          "body": [
+            "A credit note is an invoice with negative amounts. It cancels all or part of an invoice that has already been sent. The customer then only owes what is left.",
+            "The credit note is a sales document in its own right. It gets its own number and date, and it is kept as long as the invoice."
+          ]
+        },
+        {
+          "heading": "When do you need a credit note?",
+          "list": [
+            "Wrong number of hours or wrong hourly rate",
+            "The invoice went to the wrong customer or organisation number",
+            "A job was invoiced twice",
+            "You give a reduction or discount after a complaint",
+            "The customer should not pay for the job after all"
+          ]
+        },
+        {
+          "heading": "What do the rules say?",
+          "body": [
+            "Sales documents must be numbered in a sequence that can be checked (Bookkeeping Regulations § 5-1-3). That is why you cannot delete a sent invoice, give its number to another invoice or change the figures in it.",
+            "If you issue a new invoice to replace one that has already been sent, you must also issue a credit note that reverses the original (Bookkeeping Regulations § 5-2-7)."
+          ]
+        },
+        {
+          "heading": "What should the credit note show?",
+          "body": [
+            "The credit note is a sales document, so it needs the same details as an invoice. Also include which invoice it refers to, so the customer and the accountant can see the link."
+          ],
+          "list": [
+            "The word “Credit note”, a number and a date",
+            "Seller and buyer, as on the invoice",
+            "The number of the invoice being credited",
+            "What is credited and why, for example “Wrong number of hours”",
+            "Amount excl. VAT, VAT and total, with a minus sign"
+          ]
+        },
+        {
+          "heading": "Example: wrong number of hours",
+          "body": [
+            "Invoice 1042 was sent with 6 hours of crane truck at NOK 1,500. The correct figure was 5 hours. The prices are only an example."
+          ],
+          "table": {
+            "caption": "Credit note and new invoice for invoice 1042",
+            "head": [
+              "Document",
+              "Line",
+              "Excl. VAT",
+              "Incl. 25% VAT"
+            ],
+            "rows": [
+              [
+                "Invoice 1042",
+                "6 h × NOK 1,500",
+                "NOK 9,000",
+                "NOK 11,250"
+              ],
+              [
+                "Credit note 1043",
+                "Credits invoice 1042",
+                "−NOK 9,000",
+                "−NOK 11,250"
+              ],
+              [
+                "Invoice 1044",
+                "5 h × NOK 1,500",
+                "NOK 7,500",
+                "NOK 9,375"
+              ]
+            ]
+          },
+          "after": [
+            "The customer pays NOK 9,375. If the customer has already paid invoice 1042, you owe the customer NOK 1,875, which you pay back or deduct from the next invoice as agreed."
+          ]
+        },
+        {
+          "heading": "How MaskinGo does it",
+          "body": [
+            "An issued invoice is locked. When you press Credit invoice and write why, MaskinGo creates a credit note that cancels the whole invoice with the same amounts, negative. It gets the next number in the same series, with no gaps. The job then opens again, so you correct the draft and issue a new invoice. The credit note is sent to the customer only when you press Send.",
+            "Partial credits, such as a 10% reduction, are not possible in MaskinGo today. In that case you credit the whole invoice and issue a new one with the right amount."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I just delete the invoice and make a new one?",
+          "a": "No, not once it has been sent. The number series must be checkable, and the original invoice must be kept. Mistakes are corrected with a credit note."
+        },
+        {
+          "q": "Does the credit note get its own number?",
+          "a": "Yes. It is a separate sales document with a number and a date. In MaskinGo it gets the next number in the same series as the invoices."
+        },
+        {
+          "q": "Do I have to send the credit note to the customer?",
+          "a": "Yes, the customer needs it for their accounts. In MaskinGo it is sent as a PDF by email when you press Send credit note."
+        }
+      ]
+    },
+    "workOrder": {
+      "navName": "Work order",
+      "metaTitle": "Work order for machine jobs: what to include · MaskinGo",
+      "metaDescription": "A good work order for digging, crane trucks and haulage: what to include, how to record extra work, and why a signature saves you from arguments.",
+      "summary": "What a work order for digging, crane trucks and haulage should contain.",
+      "title": "Work order for machine jobs: what to include",
+      "lead": "The work order tells the operator what to do, and it is the record you need when the invoice is made. Here is what it should contain, and what is most often missing.",
+      "sections": [
+        {
+          "heading": "What is a work order?",
+          "body": [
+            "A work order is the message from the office to the operator: who the job is for, where, when, with which machine and what needs doing. When the job is finished, it shows what was actually done.",
+            "Without a work order, the agreement lives in a phone call or a text message. That makes it hard to show the customer what was agreed when the invoice arrives."
+          ]
+        },
+        {
+          "heading": "What to include",
+          "list": [
+            "Customer, and the customer's order number or reference if they have one",
+            "Job address, and where the machine should stand",
+            "Contact person on site with a phone number",
+            "Date and arrival time, and roughly how long the job takes",
+            "Which machine or truck, and who drives it",
+            "What needs doing, as specifically as possible",
+            "Agreed price: hourly rate, minimum time and extras"
+          ]
+        },
+        {
+          "heading": "Before digging and lifting",
+          "body": [
+            "Write on the work order who is responsible for what must be ready before the machine arrives. Then the operator does not have to wait, and the customer knows what was agreed."
+          ],
+          "list": [
+            "Have cables and pipes in the ground been located before digging?",
+            "Is there room for the outriggers, and can the ground take the weight?",
+            "Does the road need closing, or is a permit from the municipality needed?",
+            "Who on site shows where the load should go?"
+          ]
+        },
+        {
+          "heading": "Extra work along the way",
+          "body": [
+            "If the customer asks for more than the work order says, write it down at once: what, how long and who asked for it. Take a photo if it helps. A short note on site is much easier to invoice than an argument three weeks later."
+          ]
+        },
+        {
+          "heading": "A signature when the job is done",
+          "body": [
+            "Let the customer or the contact person check the time and the work done, and sign before the operator leaves. With a signature and photos, the invoice rarely raises questions."
+          ]
+        },
+        {
+          "heading": "How MaskinGo does it",
+          "body": [
+            "Every job has a customer, address, site contact, date, time, machine, operator and a description of the work, and the customer's price is shown on the job. Operators see their jobs on their phone, press I'm on my way, I've arrived and I'm finished, take photos and let the customer sign with a finger. Once the time is approved, the job becomes an invoice draft."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does the work order have to be in writing?",
+          "a": "The law has no separate requirement for it, but a written agreement makes it much easier to show what was ordered if the customer complains about the invoice."
+        },
+        {
+          "q": "What is the difference between a work order and an order confirmation?",
+          "a": "The order confirmation goes to the customer and confirms the order and the price. The work order is the internal message to the operator about what to do."
+        },
+        {
+          "q": "Can the customer sign on a phone?",
+          "a": "Yes. In MaskinGo the customer signs with a finger on the operator's phone, and the signature is saved on the job."
+        }
+      ]
+    },
+    "hourlyRate": {
+      "navName": "Hourly rate for machines",
+      "metaTitle": "Hourly rate for excavators and crane trucks: how to work it out",
+      "metaDescription": "How to work out the hourly rate for an excavator, crane truck or lorry: capital, fuel, operator, maintenance and profit, with a worked example.",
+      "summary": "Work out what a machine hour must cost, with an example.",
+      "title": "Hourly rate for excavators and crane trucks: how to work it out",
+      "lead": "Many set their hourly rate by what the competitor charges. But only you know what your machine costs. Here is a simple way to work out the rate.",
+      "sections": [
+        {
+          "heading": "Five parts of the hourly rate",
+          "list": [
+            "Capital: the machine's loss in value and interest on the money tied up in it",
+            "Fixed costs: insurance, fees, inspections",
+            "Maintenance and repairs",
+            "Running costs: fuel, AdBlue, oil and wear parts per hour",
+            "Operator: wages and everything that comes on top of wages"
+          ],
+          "after": [
+            "Finally you add administration and profit."
+          ]
+        },
+        {
+          "heading": "How many hours can you invoice?",
+          "body": [
+            "This is the figure that matters most. Fixed costs must be spread over the hours you actually invoice, not the hours the machine stands ready. Be honest: weather, season, workshop visits and waiting mean many machines invoice far fewer hours than a full working year."
+          ]
+        },
+        {
+          "heading": "Worked example: excavator",
+          "body": [
+            "All figures are only an example. Use your own from your accounts and lease agreement. The machine costs NOK 1,800,000, will be used for 8 years and sold for NOK 400,000. It invoices 1,200 hours a year."
+          ],
+          "table": {
+            "caption": "Cost per invoiced hour, excl. VAT",
+            "head": [
+              "Item",
+              "Calculation",
+              "Per hour"
+            ],
+            "rows": [
+              [
+                "Loss in value",
+                "(1,800,000 − 400,000) / 8 years = NOK 175,000 / 1,200 h",
+                "NOK 145.83"
+              ],
+              [
+                "Interest",
+                "6% of NOK 1,100,000 = NOK 66,000 / 1,200 h",
+                "NOK 55.00"
+              ],
+              [
+                "Insurance and fees",
+                "NOK 30,000 / 1,200 h",
+                "NOK 25.00"
+              ],
+              [
+                "Maintenance",
+                "NOK 80,000 / 1,200 h",
+                "NOK 66.67"
+              ],
+              [
+                "Fuel",
+                "12 litres × NOK 15",
+                "NOK 180.00"
+              ],
+              [
+                "Operator",
+                "NOK 300 wage + 40% on top",
+                "NOK 420.00"
+              ],
+              [
+                "Administration",
+                "NOK 60,000 / 1,200 h",
+                "NOK 50.00"
+              ],
+              [
+                "Cost",
+                "Total",
+                "NOK 942.50"
+              ]
+            ]
+          },
+          "after": [
+            "Interest is calculated on the average value over the period: (1,800,000 + 400,000) / 2 = NOK 1,100,000. The 40% on the operator's wage is an estimate for holiday pay, employer's contribution, pension and insurance.",
+            "With 15% profit the hourly rate becomes 942.50 × 1.15 = NOK 1,083.88, rounded up to NOK 1,090 excl. VAT."
+          ]
+        },
+        {
+          "heading": "What happens with fewer hours?",
+          "body": [
+            "If the machine invoices 900 hours instead of 1,200, the fixed costs per hour rise by a third. In the example the cost rises from NOK 942.50 to NOK 1,056.67 per hour, and the hourly rate with 15% profit becomes around NOK 1,220. That is why charging for minimum time and travel matters."
+          ]
+        },
+        {
+          "heading": "How MaskinGo does it",
+          "body": [
+            "Every machine and truck has its own hourly rate and minimum time, and a customer can have their own agreed price. Once the operator's time is approved, the invoice draft works out hours, minimum time and evening rates at the right price, so what you calculated actually ends up on the invoice."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a normal hourly rate for an excavator?",
+          "a": "It varies a lot with machine size, area, equipment and whether an operator is included. We do not give a figure, because a price that does not cover your own costs is the wrong price for you. Work out your own and compare it with the market."
+        },
+        {
+          "q": "Should the hourly rate include VAT?",
+          "a": "To businesses the hourly rate is usually given excluding VAT. To private customers, the price you advertise must include VAT."
+        },
+        {
+          "q": "How often should I recalculate the hourly rate?",
+          "a": "At least once a year, and when fuel prices, interest rates or wages change a lot, or when you buy a new machine."
+        }
+      ]
+    },
+    "overtime": {
+      "navName": "Overtime for operators",
+      "metaTitle": "Overtime for machine operators and drivers in Norway · MaskinGo",
+      "metaDescription": "When is it overtime, how much extra must be paid, and how much overtime is allowed? The Working Environment Act rules for operators and drivers, with an example.",
+      "summary": "The Working Environment Act rules on overtime, with an example.",
+      "title": "Overtime for machine operators and drivers: rules and calculation",
+      "lead": "Long days are common in construction and haulage. Here is what the Norwegian Working Environment Act says about overtime, extra pay and limits, and how to work out the pay.",
+      "sections": [
+        {
+          "heading": "When is it overtime?",
+          "body": [
+            "Under the Working Environment Act it is overtime when you work more than 9 hours in 24 hours or 40 hours in seven days (§ 10-4 and § 10-6 second paragraph).",
+            "Many have agreed on 37.5 hours a week. The hours between 37.5 and 40 are often called additional hours. The law does not require overtime pay for them, but the employment contract or collective agreement may. Check what your agreement says."
+          ]
+        },
+        {
+          "heading": "How much extra pay?",
+          "body": [
+            "Overtime must be paid with a supplement of at least 40% of the pay for the same work in normal working hours (§ 10-6 eleventh paragraph). A collective agreement may give more. Employer and employee can agree in writing that overtime is taken wholly or partly as time off (§ 10-6 twelfth paragraph)."
+          ]
+        },
+        {
+          "heading": "How much overtime is allowed?",
+          "list": [
+            "At most 10 hours of overtime in seven days",
+            "At most 25 hours in four consecutive weeks",
+            "At most 200 hours in 52 weeks",
+            "Total working time at most 13 hours in 24 hours and 48 hours in seven days"
+          ],
+          "after": [
+            "More can be agreed in businesses with a collective agreement, or with permission from the Labour Inspection Authority (§ 10-6). In addition, the employee must have at least 11 consecutive hours off in 24 hours (§ 10-8)."
+          ]
+        },
+        {
+          "heading": "Worked example",
+          "body": [
+            "Hourly wage NOK 280. The employment contract says hours over 7.5 a day are paid with a 40% supplement. The operator works 10 hours one day, with the break already deducted. The figures are only an example."
+          ],
+          "list": [
+            "Normal time: 7.5 h × NOK 280 = NOK 2,100",
+            "Overtime: 2.5 h × NOK 392 (NOK 280 + 40%) = NOK 980",
+            "Total for the day: NOK 3,080"
+          ]
+        },
+        {
+          "heading": "Breaks and timesheets",
+          "body": [
+            "If you work more than 5.5 hours, you must have at least one break, in total at least half an hour if the day is 8 hours or more. If you cannot freely leave the workplace during the break, it counts as working time (§ 10-9).",
+            "The employer must keep a record of how much each employee has worked (§ 10-7). Drivers of heavy vehicles also have their own rules on driving and rest times."
+          ]
+        },
+        {
+          "heading": "How MaskinGo does it",
+          "body": [
+            "Each employee fills in their timesheet on their phone and confirms it. You choose whether overtime counts by hours per day or by time of day, with one or two levels, for example +40% and +100%. The accountant receives the timesheet as a PDF. MaskinGo counts overtime per day and does not check the weekly limits in the law for you."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is 40% overtime pay a minimum?",
+          "a": "Yes. Working Environment Act § 10-6 says the supplement must be at least 40%. A collective agreement or the employment contract may give more."
+        },
+        {
+          "q": "Does the break count as working time?",
+          "a": "Only if you cannot freely leave the workplace during the break, or there is no suitable break room (§ 10-9). Otherwise the break is deducted."
+        },
+        {
+          "q": "Do the rules apply to me as a sole trader (ENK)?",
+          "a": "No, the working time rules apply to employees. As the owner of an ENK you are not employed by your own business, but the rules apply to the people you employ."
+        }
+      ]
     }
   },
   "Workload": {

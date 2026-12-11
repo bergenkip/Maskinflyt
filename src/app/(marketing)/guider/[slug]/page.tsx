@@ -7,7 +7,7 @@ import { TrialOffer } from "@/components/trial-offer";
 import { IndustryLink } from "@/components/industry-link";
 import {
   GUIDES_PATH,
-  GUIDES_UPDATED,
+  guideUpdated,
   guideFromSlug,
   guidePath,
   guideRelated,
@@ -54,7 +54,7 @@ function GuideArticle({ guide }: { guide: Guide }) {
   const faq = t.raw(`${guide}.faq`) as IndustryQuestion[];
   const related = guideRelated[guide];
   const others = guides.filter((other) => other !== guide);
-  const updated = format.dateTime(new Date(`${GUIDES_UPDATED}T12:00:00Z`), {
+  const updated = format.dateTime(new Date(`${guideUpdated[guide]}T12:00:00Z`), {
     day: "numeric",
     month: "long",
     year: "numeric",
@@ -69,8 +69,8 @@ function GuideArticle({ guide }: { guide: Guide }) {
         "@type": "Article",
         headline: t(`${guide}.title`),
         description: t(`${guide}.metaDescription`),
-        datePublished: GUIDES_UPDATED,
-        dateModified: GUIDES_UPDATED,
+        datePublished: guideUpdated[guide],
+        dateModified: guideUpdated[guide],
         mainEntityOfPage: `${SITE_URL}${guidePath(guide)}`,
         author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
         publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
@@ -123,7 +123,7 @@ function GuideArticle({ guide }: { guide: Guide }) {
         <h1 className="mt-5 text-3xl leading-tight font-semibold tracking-tight sm:text-5xl">{t(`${guide}.title`)}</h1>
         <p className="mt-5 text-lg leading-relaxed text-muted">{t(`${guide}.lead`)}</p>
         <p className="mt-4 text-sm text-muted">
-          <time dateTime={GUIDES_UPDATED}>{t("updated", { date: updated })}</time>
+          <time dateTime={guideUpdated[guide]}>{t("updated", { date: updated })}</time>
         </p>
       </header>
 

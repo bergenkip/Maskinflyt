@@ -2519,6 +2519,373 @@
           "a": "Pertraukos atimamos iš dirbto laiko. MaskinGo pertrauka pirmiausia atimama iš valandų su įprasta kaina."
         }
       ]
+    },
+    "creditNote": {
+      "navName": "Kreditinė sąskaita",
+      "metaTitle": "Kreditinė sąskaita (kreditnota): kaip ištaisyti klaidą · MaskinGo",
+      "metaDescription": "Kada reikia kreditinės sąskaitos, ką sako Norvegijos apskaitos taisyklės ir kaip ištaisyti sąskaitą su klaidingomis valandomis, kaina ar klientu. Su pavyzdžiu.",
+      "summary": "Kaip ištaisyti išsiųstą sąskaitą kreditine sąskaita ir nauja sąskaita.",
+      "title": "Kreditinė sąskaita: kaip ištaisyti klaidingą sąskaitą",
+      "lead": "Išsiųstos sąskaitos keisti ar ištrinti negalima. Jei joje yra klaida, išrašote kreditinę sąskaitą (norv. kreditnota) ir, jei reikia, naują sąskaitą. Štai taisyklės ir žingsniai.",
+      "sections": [
+        {
+          "heading": "Kas yra kreditinė sąskaita?",
+          "body": [
+            "Kreditinė sąskaita yra sąskaita su neigiamomis sumomis. Ji panaikina visą jau išsiųstą sąskaitą arba jos dalį. Tada klientas skolingas tik tai, kas lieka.",
+            "Kreditinė sąskaita pati yra pardavimo dokumentas. Ji gauna savo numerį ir datą ir saugoma taip pat ilgai kaip sąskaita."
+          ]
+        },
+        {
+          "heading": "Kada reikia kreditinės sąskaitos?",
+          "list": [
+            "Klaidingas valandų skaičius arba valandinis įkainis",
+            "Sąskaita išsiųsta ne tam klientui arba su klaidingu įmonės kodu",
+            "Tas pats darbas į sąskaitą įtrauktas du kartus",
+            "Po skundo suteikiate nuolaidą",
+            "Klientas visgi neturi mokėti už darbą"
+          ]
+        },
+        {
+          "heading": "Ką sako taisyklės?",
+          "body": [
+            "Pardavimo dokumentai turi būti numeruojami patikrinama seka (bokføringsforskriften § 5-1-3). Todėl išsiųstos sąskaitos negalima ištrinti, jos numerio atiduoti kitai sąskaitai ar pakeisti joje skaičių.",
+            "Jei išrašote naują sąskaitą vietoj jau išsiųstos, turite išrašyti ir kreditinę sąskaitą, kuri panaikina pradinę (bokføringsforskriften § 5-2-7)."
+          ]
+        },
+        {
+          "heading": "Kas turi būti kreditinėje sąskaitoje?",
+          "body": [
+            "Kreditinė sąskaita yra pardavimo dokumentas, todėl joje turi būti tie patys duomenys kaip sąskaitoje. Papildomai nurodykite, kuriai sąskaitai ji skirta, kad klientas ir buhalteris matytų ryšį."
+          ],
+          "list": [
+            "Žodis „Kreditnota“, numeris ir data",
+            "Pardavėjas ir pirkėjas, kaip sąskaitoje",
+            "Kredituojamos sąskaitos numeris",
+            "Kas kredituojama ir kodėl, pvz. „Klaidingas valandų skaičius“",
+            "Suma be PVM, PVM ir bendra suma su minuso ženklu"
+          ]
+        },
+        {
+          "heading": "Pavyzdys: klaidingas valandų skaičius",
+          "body": [
+            "Sąskaita 1042 išsiųsta už 6 valandas krano po 1 500 kr. Teisingai buvo 5 valandos. Kainos yra tik pavyzdys."
+          ],
+          "table": {
+            "caption": "Kreditinė sąskaita ir nauja sąskaita sąskaitai 1042",
+            "head": [
+              "Dokumentas",
+              "Eilutė",
+              "Be PVM",
+              "Su 25 % PVM"
+            ],
+            "rows": [
+              [
+                "Sąskaita 1042",
+                "6 val. × 1 500 kr",
+                "9 000 kr",
+                "11 250 kr"
+              ],
+              [
+                "Kreditinė sąskaita 1043",
+                "Kredituoja sąskaitą 1042",
+                "−9 000 kr",
+                "−11 250 kr"
+              ],
+              [
+                "Sąskaita 1044",
+                "5 val. × 1 500 kr",
+                "7 500 kr",
+                "9 375 kr"
+              ]
+            ]
+          },
+          "after": [
+            "Klientas sumoka 9 375 kr. Jei klientas jau apmokėjo sąskaitą 1042, jūs esate skolingi klientui 1 875 kr: grąžinate juos arba, susitarus, atimate iš kitos sąskaitos."
+          ]
+        },
+        {
+          "heading": "Kaip tai daro MaskinGo",
+          "body": [
+            "Išrašyta sąskaita užrakinama. Paspaudus „Kredituoti sąskaitą“ ir įrašius priežastį, MaskinGo sukuria kreditinę sąskaitą, kuri panaikina visą sąskaitą tomis pačiomis, tik neigiamomis sumomis. Ji gauna kitą numerį toje pačioje serijoje, be spragų. Tada užsakymas vėl atidaromas: ištaisote juodraštį ir išrašote naują sąskaitą. Kreditinė sąskaita klientui siunčiama tik paspaudus „Siųsti“.",
+            "Dalinio kreditavimo, pvz. 10 % nuolaidos, MaskinGo šiuo metu nėra. Tokiu atveju kredituojate visą sąskaitą ir išrašote naują su teisinga suma."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ar galiu tiesiog ištrinti sąskaitą ir sukurti naują?",
+          "a": "Ne, kai ji jau išsiųsta. Numerių seka turi būti patikrinama, o pradinė sąskaita turi būti saugoma. Klaidos taisomos kreditine sąskaita."
+        },
+        {
+          "q": "Ar kreditinė sąskaita gauna savo numerį?",
+          "a": "Taip. Tai atskiras pardavimo dokumentas su numeriu ir data. MaskinGo ji gauna kitą numerį toje pačioje serijoje kaip sąskaitos."
+        },
+        {
+          "q": "Ar kreditinę sąskaitą reikia siųsti klientui?",
+          "a": "Taip, klientui jos reikia apskaitai. MaskinGo ji išsiunčiama PDF el. paštu, kai paspaudžiate „Siųsti kreditinę sąskaitą“."
+        }
+      ]
+    },
+    "workOrder": {
+      "navName": "Darbo užsakymas",
+      "metaTitle": "Darbo užsakymas technikos darbui: ką įrašyti · MaskinGo",
+      "metaDescription": "Geras darbo užsakymas kasimui, kranui ir pervežimui: ką įrašyti, kaip užfiksuoti papildomus darbus ir kodėl parašas apsaugo nuo ginčų.",
+      "summary": "Ką turi apimti darbo užsakymas kasimui, kranui ir pervežimui.",
+      "title": "Darbo užsakymas technikos darbui: ką įrašyti",
+      "lead": "Darbo užsakymas (norv. arbeidsordre) pasako operatoriui, ką daryti, ir yra įrodymas, kai ruošiama sąskaita. Štai kas jame turi būti ir ko dažniausiai trūksta.",
+      "sections": [
+        {
+          "heading": "Kas yra darbo užsakymas?",
+          "body": [
+            "Darbo užsakymas yra biuro žinutė operatoriui: kam darbas, kur, kada, kokia technika ir ką reikia padaryti. Kai darbas baigtas, jis parodo, kas iš tikrųjų padaryta.",
+            "Be darbo užsakymo susitarimas lieka telefono pokalbyje ar SMS žinutėje. Tada sunku parodyti klientui, dėl ko susitarta, kai ateina sąskaita."
+          ]
+        },
+        {
+          "heading": "Ką įrašyti",
+          "list": [
+            "Klientą ir kliento užsakymo numerį ar nuorodą, jei jie turi",
+            "Darbo adresą ir kur turi stovėti technika",
+            "Kontaktinį asmenį vietoje su telefono numeriu",
+            "Datą ir atvykimo laiką bei apytikslę darbo trukmę",
+            "Kokia technika ar automobilis ir kas vairuoja",
+            "Ką reikia padaryti, kuo konkrečiau",
+            "Sutartą kainą: valandinį įkainį, minimalų laiką ir priedus"
+          ]
+        },
+        {
+          "heading": "Prieš kasant ir keliant",
+          "body": [
+            "Darbo užsakyme įrašykite, kas atsakingas už tai, kas turi būti paruošta iki atvykstant technikai. Tada operatoriui nereikia laukti, o klientas žino, dėl ko susitarta."
+          ],
+          "list": [
+            "Ar prieš kasant pažymėti po žeme esantys kabeliai ir vamzdžiai?",
+            "Ar yra vietos atramoms ir ar gruntas atlaikys svorį?",
+            "Ar reikia uždaryti kelią ar gauti savivaldybės leidimą?",
+            "Kas vietoje parodys, kur dėti krovinį?"
+          ]
+        },
+        {
+          "heading": "Papildomi darbai eigoje",
+          "body": [
+            "Jei klientas prašo daugiau, nei parašyta darbo užsakyme, užsirašykite iš karto: ką, kiek laiko ir kas paprašė. Jei padeda, nufotografuokite. Trumpą pastabą vietoje daug lengviau įtraukti į sąskaitą nei ginčytis po trijų savaičių."
+          ]
+        },
+        {
+          "heading": "Parašas, kai darbas baigtas",
+          "body": [
+            "Leiskite klientui ar kontaktiniam asmeniui peržiūrėti laiką ir atliktą darbą bei pasirašyti prieš operatoriui išvykstant. Su parašu ir nuotraukomis sąskaita retai kelia klausimų."
+          ]
+        },
+        {
+          "heading": "Kaip tai daro MaskinGo",
+          "body": [
+            "Kiekvienas užsakymas turi klientą, adresą, kontaktą vietoje, datą, laiką, techniką, operatorių ir darbo aprašymą, o kliento kaina rodoma užsakyme. Operatorius savo užsakymus mato telefone, spaudžia „Važiuoju“, „Atvykau“ ir „Baigiau“, fotografuoja ir leidžia klientui pasirašyti pirštu. Kai laikas patvirtinamas, užsakymas tampa sąskaitos juodraščiu."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ar darbo užsakymas turi būti raštu?",
+          "a": "Įstatyme atskiro reikalavimo nėra, bet rašytinis susitarimas labai palengvina įrodyti, kas buvo užsakyta, jei klientas skundžiasi sąskaita."
+        },
+        {
+          "q": "Kuo skiriasi darbo užsakymas nuo užsakymo patvirtinimo?",
+          "a": "Užsakymo patvirtinimas siunčiamas klientui ir patvirtina užsakymą bei kainą. Darbo užsakymas yra vidinė žinutė operatoriui, ką daryti."
+        },
+        {
+          "q": "Ar klientas gali pasirašyti telefone?",
+          "a": "Taip. MaskinGo klientas pasirašo pirštu operatoriaus telefone, o parašas išsaugomas užsakyme."
+        }
+      ]
+    },
+    "hourlyRate": {
+      "navName": "Technikos valandos kaina",
+      "metaTitle": "Ekskavatoriaus ir krano valandos kaina: kaip apskaičiuoti",
+      "metaDescription": "Kaip apskaičiuoti ekskavatoriaus, krano ar sunkvežimio valandos kainą: kapitalas, kuras, operatorius, priežiūra ir pelnas, su skaičiavimo pavyzdžiu.",
+      "summary": "Apskaičiuokite, kiek turi kainuoti technikos valanda, su pavyzdžiu.",
+      "title": "Ekskavatoriaus ir krano valandos kaina: kaip apskaičiuoti",
+      "lead": "Daugelis valandos kainą nustato pagal tai, kiek ima konkurentas. Bet tik jūs žinote, kiek kainuoja jūsų technika. Štai paprastas būdas apskaičiuoti įkainį.",
+      "sections": [
+        {
+          "heading": "Penkios valandos kainos dalys",
+          "list": [
+            "Kapitalas: technikos vertės mažėjimas ir palūkanos už joje įšaldytus pinigus",
+            "Pastovios išlaidos: draudimas, mokesčiai, patikros",
+            "Priežiūra ir remontas",
+            "Eksploatacija: kuras, AdBlue, alyva ir dylančios dalys per valandą",
+            "Operatorius: atlyginimas ir viskas, kas mokama papildomai prie jo"
+          ],
+          "after": [
+            "Galiausiai pridedate administravimą ir pelną."
+          ]
+        },
+        {
+          "heading": "Kiek valandų galite įtraukti į sąskaitas?",
+          "body": [
+            "Šis skaičius svarbiausias. Pastovios išlaidos turi būti paskirstytos valandoms, kurias tikrai įtraukiate į sąskaitas, o ne valandoms, kai technika stovi pasiruošusi. Būkite sąžiningi: oras, sezonas, remontas ir laukimas lemia, kad daug technikos per metus apmokamų valandų turi gerokai mažiau nei pilnas darbo metų laikas."
+          ]
+        },
+        {
+          "heading": "Skaičiavimo pavyzdys: ekskavatorius",
+          "body": [
+            "Visi skaičiai yra tik pavyzdys. Naudokite savo duomenis iš apskaitos ir lizingo sutarties. Technika kainuoja 1 800 000 kr, bus naudojama 8 metus ir parduota už 400 000 kr. Per metus į sąskaitas įtraukiama 1 200 valandų."
+          ],
+          "table": {
+            "caption": "Kaina už apmokamą valandą, be PVM",
+            "head": [
+              "Straipsnis",
+              "Skaičiavimas",
+              "Per valandą"
+            ],
+            "rows": [
+              [
+                "Vertės mažėjimas",
+                "(1 800 000 − 400 000) / 8 m. = 175 000 kr / 1 200 val.",
+                "145,83 kr"
+              ],
+              [
+                "Palūkanos",
+                "6 % nuo 1 100 000 kr = 66 000 kr / 1 200 val.",
+                "55,00 kr"
+              ],
+              [
+                "Draudimas ir mokesčiai",
+                "30 000 kr / 1 200 val.",
+                "25,00 kr"
+              ],
+              [
+                "Priežiūra",
+                "80 000 kr / 1 200 val.",
+                "66,67 kr"
+              ],
+              [
+                "Kuras",
+                "12 litrų × 15 kr",
+                "180,00 kr"
+              ],
+              [
+                "Operatorius",
+                "300 kr atlyginimas + 40 % papildomai",
+                "420,00 kr"
+              ],
+              [
+                "Administravimas",
+                "60 000 kr / 1 200 val.",
+                "50,00 kr"
+              ],
+              [
+                "Savikaina",
+                "Iš viso",
+                "942,50 kr"
+              ]
+            ]
+          },
+          "after": [
+            "Palūkanos skaičiuojamos nuo vidutinės vertės per laikotarpį: (1 800 000 + 400 000) / 2 = 1 100 000 kr. 40 % prie operatoriaus atlyginimo yra apytikslis atostoginių, darbdavio įmokų, pensijos ir draudimo įvertis.",
+            "Pridėjus 15 % pelno, valandos kaina yra 942,50 × 1,15 = 1 083,88 kr, suapvalinus į didesnę pusę 1 090 kr be PVM."
+          ]
+        },
+        {
+          "heading": "Kas nutinka, kai valandų mažiau?",
+          "body": [
+            "Jei technika per metus turi 900 apmokamų valandų vietoj 1 200, pastovios išlaidos valandai išauga trečdaliu. Pavyzdyje savikaina pakyla nuo 942,50 kr iki 1 056,67 kr per valandą, o valandos kaina su 15 % pelno tampa apie 1 220 kr. Todėl svarbu imti mokestį už minimalų laiką ir atvykimą."
+          ]
+        },
+        {
+          "heading": "Kaip tai daro MaskinGo",
+          "body": [
+            "Kiekviena technika ir automobilis turi savo valandinį įkainį ir minimalų laiką, o klientas gali turėti savo sutartą kainą. Kai operatoriaus laikas patvirtinamas, sąskaitos juodraštis apskaičiuoja valandas, minimalų laiką ir vakaro priedą teisinga kaina, todėl tai, ką apskaičiavote, tikrai patenka į sąskaitą."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kokia įprasta ekskavatoriaus valandos kaina?",
+          "a": "Ji labai skiriasi pagal technikos dydį, regioną, įrangą ir tai, ar įskaičiuotas operatorius. Skaičiaus nenurodome, nes kaina, kuri nepadengia jūsų išlaidų, jums yra neteisinga kaina. Apskaičiuokite savo ir palyginkite su rinka."
+        },
+        {
+          "q": "Ar valandos kaina turi būti su PVM ar be?",
+          "a": "Įmonėms valandos kaina paprastai nurodoma be PVM. Privatiems asmenims reklamuojama kaina turi būti nurodyta su PVM."
+        },
+        {
+          "q": "Kaip dažnai perskaičiuoti valandos kainą?",
+          "a": "Bent kartą per metus ir tada, kai labai pasikeičia kuro kaina, palūkanos ar atlyginimai, arba kai perkate naują techniką."
+        }
+      ]
+    },
+    "overtime": {
+      "navName": "Viršvalandžiai operatoriams",
+      "metaTitle": "Viršvalandžiai technikos operatoriams ir vairuotojams Norvegijoje",
+      "metaDescription": "Kada tai viršvalandžiai, kiek reikia primokėti ir kiek viršvalandžių leidžiama? Norvegijos darbo aplinkos įstatymo taisyklės operatoriams ir vairuotojams, su pavyzdžiu.",
+      "summary": "Darbo aplinkos įstatymo taisyklės dėl viršvalandžių, su pavyzdžiu.",
+      "title": "Viršvalandžiai technikos operatoriams ir vairuotojams: taisyklės ir skaičiavimas",
+      "lead": "Ilgos dienos statybose ir transporte yra įprastos. Štai ką Norvegijos darbo aplinkos įstatymas (arbeidsmiljøloven) sako apie viršvalandžius, priedus ir ribas ir kaip apskaičiuoti atlyginimą.",
+      "sections": [
+        {
+          "heading": "Kada tai viršvalandžiai?",
+          "body": [
+            "Pagal darbo aplinkos įstatymą viršvalandžiai yra tada, kai dirbate daugiau nei 9 valandas per 24 valandas arba 40 valandų per septynias dienas (§ 10-4 ir § 10-6 antroji dalis).",
+            "Daugelis yra susitarę dėl 37,5 valandos per savaitę. Valandos nuo 37,5 iki 40 dažnai vadinamos papildomu darbu (merarbeid). Įstatymas už jas viršvalandžių priedo nereikalauja, bet darbo sutartis ar kolektyvinė sutartis gali reikalauti. Patikrinkite, kas parašyta jūsų sutartyje."
+          ]
+        },
+        {
+          "heading": "Koks priedas?",
+          "body": [
+            "Už viršvalandžius turi būti mokamas bent 40 % priedas prie atlyginimo už tokį patį darbą įprastu darbo laiku (§ 10-6 vienuoliktoji dalis). Kolektyvinė sutartis gali numatyti daugiau. Darbdavys ir darbuotojas gali raštu susitarti, kad viršvalandžiai visai ar iš dalies kompensuojami laisvu laiku (§ 10-6 dvyliktoji dalis)."
+          ]
+        },
+        {
+          "heading": "Kiek viršvalandžių leidžiama?",
+          "list": [
+            "Ne daugiau kaip 10 viršvalandžių per septynias dienas",
+            "Ne daugiau kaip 25 valandos per keturias savaites iš eilės",
+            "Ne daugiau kaip 200 valandų per 52 savaites",
+            "Bendras darbo laikas ne daugiau kaip 13 valandų per 24 valandas ir 48 valandos per septynias dienas"
+          ],
+          "after": [
+            "Daugiau galima susitarti įmonėse, turinčiose kolektyvinę sutartį, arba gavus Darbo inspekcijos (Arbeidstilsynet) leidimą (§ 10-6). Be to, darbuotojas per 24 valandas turi turėti bent 11 valandų nepertraukiamo poilsio (§ 10-8)."
+          ]
+        },
+        {
+          "heading": "Skaičiavimo pavyzdys",
+          "body": [
+            "Valandinis atlyginimas 280 kr. Darbo sutartyje parašyta, kad valandos virš 7,5 per dieną apmokamos su 40 % priedu. Operatorius vieną dieną dirba 10 valandų, pertrauka jau atimta. Skaičiai yra tik pavyzdys."
+          ],
+          "list": [
+            "Įprastas laikas: 7,5 val. × 280 kr = 2 100 kr",
+            "Viršvalandžiai: 2,5 val. × 392 kr (280 kr + 40 %) = 980 kr",
+            "Iš viso už dieną: 3 080 kr"
+          ]
+        },
+        {
+          "heading": "Pertraukos ir darbo laiko apskaita",
+          "body": [
+            "Jei dirbate ilgiau nei 5,5 valandos, turite turėti bent vieną pertrauką, iš viso bent pusvalandį, jei diena trunka 8 valandas ar ilgiau. Jei pertraukos metu negalite laisvai palikti darbo vietos, ji laikoma darbo laiku (§ 10-9).",
+            "Darbdavys turi vesti apskaitą, kiek dirbo kiekvienas darbuotojas (§ 10-7). Sunkiųjų transporto priemonių vairuotojams papildomai galioja atskiros vairavimo ir poilsio laiko taisyklės."
+          ]
+        },
+        {
+          "heading": "Kaip tai daro MaskinGo",
+          "body": [
+            "Kiekvienas darbuotojas pildo darbo laiko žiniaraštį telefone ir jį patvirtina. Jūs pasirenkate, ar viršvalandžiai skaičiuojami pagal valandas per dieną, ar pagal laikrodį, su vienu ar dviem lygiais, pvz. +40 % ir +100 %. Buhalteris žiniaraštį gauna PDF formatu. MaskinGo viršvalandžius skaičiuoja per dieną ir savaitinių įstatymo ribų už jus netikrina."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ar 40 % viršvalandžių priedas yra minimumas?",
+          "a": "Taip. Darbo aplinkos įstatymo § 10-6 sako, kad priedas turi būti bent 40 %. Kolektyvinė ar darbo sutartis gali numatyti daugiau."
+        },
+        {
+          "q": "Ar pertrauka įskaičiuojama į darbo laiką?",
+          "a": "Tik jei pertraukos metu negalite laisvai palikti darbo vietos arba nėra tinkamos poilsio patalpos (§ 10-9). Kitu atveju pertrauka atimama."
+        },
+        {
+          "q": "Ar taisyklės taikomos man, jei turiu savo ENK?",
+          "a": "Ne, darbo laiko taisyklės taikomos darbuotojams. Kaip ENK savininkas nesate savo įmonės darbuotojas, bet taisyklės taikomos tiems, kuriuos įdarbinate."
+        }
+      ]
     }
   },
   "Workload": {
