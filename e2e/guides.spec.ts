@@ -10,6 +10,10 @@ const guides = {
   timesheet: "/guider/timeliste-anlegg",
   invoicing: "/guider/fakturere-maskintimer",
   minimumTime: "/guider/minstetid-kveldstillegg-kranbil",
+  creditNote: "/guider/kreditnota",
+  workOrder: "/guider/arbeidsordre-maskinjobb",
+  hourlyRate: "/guider/timepris-gravemaskin-kranbil",
+  overtime: "/guider/overtid-maskinforer",
 } as const;
 
 async function expectNoSidewaysScroll(page: Page) {
