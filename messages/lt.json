@@ -2741,12 +2741,12 @@
             "rows": [
               [
                 "Vertės mažėjimas",
-                "(1 800 000 − 400 000) / 8 m. = 175 000 kr / 1 200 val.",
+                "175 000 kr / 1 200 val.",
                 "145,83 kr"
               ],
               [
                 "Palūkanos",
-                "6 % nuo 1 100 000 kr = 66 000 kr / 1 200 val.",
+                "66 000 kr / 1 200 val.",
                 "55,00 kr"
               ],
               [
@@ -2782,7 +2782,7 @@
             ]
           },
           "after": [
-            "Palūkanos skaičiuojamos nuo vidutinės vertės per laikotarpį: (1 800 000 + 400 000) / 2 = 1 100 000 kr. 40 % prie operatoriaus atlyginimo yra apytikslis atostoginių, darbdavio įmokų, pensijos ir draudimo įvertis.",
+            "Vertės mažėjimas yra (1 800 000 − 400 000) / 8 m. = 175 000 kr per metus. Palūkanos yra 6 % nuo vidutinės vertės per laikotarpį, (1 800 000 + 400 000) / 2 = 1 100 000 kr, t. y. 66 000 kr per metus. 40 % prie operatoriaus atlyginimo yra apytikslis atostoginių, darbdavio įmokų, pensijos ir draudimo įvertis.",
             "Pridėjus 15 % pelno, valandos kaina yra 942,50 × 1,15 = 1 083,88 kr, suapvalinus į didesnę pusę 1 090 kr be PVM."
           ]
         },

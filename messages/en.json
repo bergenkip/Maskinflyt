@@ -2741,12 +2741,12 @@
             "rows": [
               [
                 "Loss in value",
-                "(1,800,000 − 400,000) / 8 years = NOK 175,000 / 1,200 h",
+                "NOK 175,000 / 1,200 h",
                 "NOK 145.83"
               ],
               [
                 "Interest",
-                "6% of NOK 1,100,000 = NOK 66,000 / 1,200 h",
+                "NOK 66,000 / 1,200 h",
                 "NOK 55.00"
               ],
               [
@@ -2782,7 +2782,7 @@
             ]
           },
           "after": [
-            "Interest is calculated on the average value over the period: (1,800,000 + 400,000) / 2 = NOK 1,100,000. The 40% on the operator's wage is an estimate for holiday pay, employer's contribution, pension and insurance.",
+            "The loss in value is (1,800,000 − 400,000) / 8 years = NOK 175,000 a year. Interest is 6% of the average value over the period, (1,800,000 + 400,000) / 2 = NOK 1,100,000, so NOK 66,000 a year. The 40% on the operator's wage is an estimate for holiday pay, employer's contribution, pension and insurance.",
             "With 15% profit the hourly rate becomes 942.50 × 1.15 = NOK 1,083.88, rounded up to NOK 1,090 excl. VAT."
           ]
         },

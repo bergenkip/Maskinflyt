@@ -2741,12 +2741,12 @@
             "rows": [
               [
                 "Verditap",
-                "(1 800 000 − 400 000) / 8 år = 175 000 kr / 1 200 t",
+                "175 000 kr / 1 200 t",
                 "145,83 kr"
               ],
               [
                 "Renter",
-                "6 % av 1 100 000 kr = 66 000 kr / 1 200 t",
+                "66 000 kr / 1 200 t",
                 "55,00 kr"
               ],
               [
@@ -2782,7 +2782,7 @@
             ]
           },
           "after": [
-            "Rentene regnes av gjennomsnittlig verdi i perioden: (1 800 000 + 400 000) / 2 = 1 100 000 kr. De 40 % på førerens lønn er et anslag for feriepenger, arbeidsgiveravgift, pensjon og forsikring.",
+            "Verditapet er (1 800 000 − 400 000) / 8 år = 175 000 kr i året. Rentene er 6 % av gjennomsnittlig verdi i perioden, (1 800 000 + 400 000) / 2 = 1 100 000 kr, altså 66 000 kr i året. De 40 % på førerens lønn er et anslag for feriepenger, arbeidsgiveravgift, pensjon og forsikring.",
             "Med 15 % fortjeneste blir timeprisen 942,50 × 1,15 = 1 083,88 kr, rundet opp til 1 090 kr eks. mva."
           ]
         },
