@@ -38,6 +38,7 @@ export const publicPaths = [
   "/guider/arbeidsordre-maskinjobb",
   "/guider/timepris-gravemaskin-kranbil",
   "/guider/overtid-maskinforer",
+  "/forslag",
   "/signup",
   "/login",
   "/personvern",

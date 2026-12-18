@@ -234,7 +234,10 @@
     "billingLink": "Open the subscription",
     "pageTitle": "Company page",
     "pageLead": "A public page where customers see what you do, where you work and how to reach you.",
-    "pageLink": "Open the company page"
+    "pageLink": "Open the company page",
+    "feedbackTitle": "Suggest an improvement",
+    "feedbackLead": "Something missing, or something awkward? Tell us, and we will make MaskinGo better.",
+    "feedbackLink": "Send a suggestion"
   },
   "Team": {
     "title": "Team",
@@ -468,7 +471,8 @@
     "linksLabel": "Links",
     "pricing": "Pricing",
     "directory": "Find a company",
-    "guides": "Guides"
+    "guides": "Guides",
+    "feedback": "Suggestions"
   },
   "Mfa": {
     "verifyTitle": "Confirm it is you",
@@ -2910,5 +2914,37 @@
     "chartDay": "Day",
     "chartHours": "Hours",
     "dayLabel": "Work this day"
+  },
+  "Feedback": {
+    "metaTitle": "Suggest an improvement | MaskinGo",
+    "metaDescription": "Tell us what MaskinGo should do better: new features, things that are awkward, or something that does not work.",
+    "title": "Suggest an improvement",
+    "lead": "What should MaskinGo do better? A new feature, something awkward, or something that does not work: we read everything that comes in.",
+    "kind": "What is it about?",
+    "kinds": {
+      "idea": "New idea",
+      "problem": "Something does not work",
+      "other": "Other"
+    },
+    "message": "Your suggestion",
+    "messageHint": "Say where in MaskinGo it is, and why it would help you. At most 2000 characters.",
+    "name": "Name (optional)",
+    "email": "E-mail (optional)",
+    "emailHint": "Only if you want an answer.",
+    "trap": "Do not fill in this field",
+    "privacy": "We use what you write only to improve MaskinGo and to answer you. Read more in the <link>privacy policy</link>.",
+    "send": "Send suggestion",
+    "sending": "Sending …",
+    "sentTitle": "Thank you for the suggestion!",
+    "sentText": "We have it and will read it. If you gave an e-mail, we will answer you there.",
+    "errors": {
+      "kindInvalid": "Choose what the suggestion is about.",
+      "messageRequired": "Write your suggestion.",
+      "messageTooLong": "The suggestion can be at most 2000 characters.",
+      "nameTooLong": "The name can be at most 100 characters.",
+      "emailInvalid": "Enter a valid e-mail address, for example name@company.no.",
+      "tooMany": "Many suggestions were sent in a short time. Try again in an hour.",
+      "unknown": "The suggestion was not sent. Try again a little later."
+    }
   }
 }

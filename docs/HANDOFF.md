@@ -589,3 +589,18 @@ Kai į `hei@maskingo.no` (Resend Receiving) ateina laiškas, Resend kviečia `PO
 - Vercel aplinkos kintamieji (Production, Sensitive): `RESEND_WEBHOOK_SECRET` (Resend webhook signing secret),
   `INBOUND_FORWARD_TO` (Li asmeninis paštas; kode jo nėra). Be jų: 503.
 - Testai: `src/lib/email/inbound.test.ts`.
+
+## Pasiūlymų forma (2026-12-18)
+
+Li prašymas: vieta, kur žmonės gali siūlyti, ką MaskinGo patobulinti.
+- Puslapis `/forslag` (viešas, be prisijungimo): tipas (Nauja idėja / Kažkas neveikia / Kita), pasiūlymas (iki 2000 simbolių),
+  vardas ir el. paštas nebūtini. Slaptas laukas robotams (kaip įmonės puslapio užklausoje).
+- Nuorodos: svetainės apačioje („Forslag“) ir programos Nustatymuose („Pasiūlymai, kaip patobulinti“).
+- Migracija `20261218090000_feedback`: lentelė `feedback` (be `organization_id`: tai pasiūlymai MaskinGo, ne įmonės duomenys).
+  RLS įjungta, jokių teisių per API: nei svečias, nei prisijungęs jų neskaito. Įrašoma tik per `submit_feedback`
+  (tikrina laukus, ne daugiau 60 per valandą iš viso ir 5 per valandą iš to paties el. pašto ar žmogaus).
+  Prisijungusio žmogaus `user_id` išsaugomas.
+- Laiškas komandai į `hei@maskingo.no` (siuntėjas `forslag@maskingo.no`, atsakymas eina pasiūlymo autoriui).
+  Testiniame režime tik į Resend testinę dėžutę.
+- Pasiūlymus Li skaito el. pašte arba Supabase → Table Editor → `feedback`.
+- Testai: `41_feedback.test.sql` (pgTAP, 12), `src/lib/feedback.test.ts`, `src/lib/email/feedback-email.test.ts`, `e2e/feedback.spec.ts`.

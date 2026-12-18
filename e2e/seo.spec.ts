@@ -37,6 +37,7 @@ test("sitemap lists only the public pages on maskingo.no", async ({ request }) =
     "https://maskingo.no/guider/arbeidsordre-maskinjobb",
     "https://maskingo.no/guider/timepris-gravemaskin-kranbil",
     "https://maskingo.no/guider/overtid-maskinforer",
+    "https://maskingo.no/forslag",
     "https://maskingo.no/signup",
     "https://maskingo.no/login",
     "https://maskingo.no/personvern",

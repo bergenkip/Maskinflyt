@@ -82,6 +82,21 @@ export default async function SettingsPage() {
           </Link>
         </section>
       )}
+      <section aria-labelledby="feedback-title" className={sectionClass}>
+        <div className="grid gap-1">
+          <h2 id="feedback-title" className="text-lg font-semibold">
+            {t("feedbackTitle")}
+          </h2>
+          <p className="text-muted">{t("feedbackLead")}</p>
+        </div>
+        <Link
+          href="/forslag"
+          className="flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-border bg-surface px-4 font-semibold text-link hover:bg-accent-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:w-fit"
+        >
+          {t("feedbackLink")}
+          <ArrowRightIcon className="size-5" />
+        </Link>
+      </section>
     </div>
   );
 }

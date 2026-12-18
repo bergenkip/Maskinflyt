@@ -234,7 +234,10 @@
     "billingLink": "Atidaryti abonementą",
     "pageTitle": "Įmonės puslapis",
     "pageLead": "Viešas puslapis, kuriame klientai mato, ką darote, kur dirbate ir kaip su jumis susisiekti.",
-    "pageLink": "Atidaryti įmonės puslapį"
+    "pageLink": "Atidaryti įmonės puslapį",
+    "feedbackTitle": "Pasiūlymai, kaip patobulinti",
+    "feedbackLead": "Ko nors trūksta ar kažkas nepatogu? Parašykite, ir patobulinsime MaskinGo.",
+    "feedbackLink": "Siųsti pasiūlymą"
   },
   "Team": {
     "title": "Komanda",
@@ -468,7 +471,8 @@
     "linksLabel": "Nuorodos",
     "pricing": "Kainos",
     "directory": "Raskite įmonę",
-    "guides": "Gidai"
+    "guides": "Gidai",
+    "feedback": "Pasiūlymai"
   },
   "Mfa": {
     "verifyTitle": "Patvirtinkite, kad tai jūs",
@@ -2910,5 +2914,37 @@
     "chartDay": "Diena",
     "chartHours": "Valandos",
     "dayLabel": "Šios dienos darbas"
+  },
+  "Feedback": {
+    "metaTitle": "Pasiūlymai, kaip patobulinti | MaskinGo",
+    "metaDescription": "Parašykite, ką MaskinGo turėtų daryti geriau: naujos funkcijos, kas nepatogu ar kas neveikia.",
+    "title": "Pasiūlymai, kaip patobulinti",
+    "lead": "Ką MaskinGo turėtų daryti geriau? Nauja funkcija, kas nors nepatogu ar neveikia: skaitome viską, kas ateina.",
+    "kind": "Apie ką pasiūlymas?",
+    "kinds": {
+      "idea": "Nauja idėja",
+      "problem": "Kažkas neveikia",
+      "other": "Kita"
+    },
+    "message": "Jūsų pasiūlymas",
+    "messageHint": "Parašykite, kurioje MaskinGo vietoje tai ir kodėl tai jums padėtų. Daugiausia 2000 simbolių.",
+    "name": "Vardas (nebūtina)",
+    "email": "El. paštas (nebūtina)",
+    "emailHint": "Tik jei norite atsakymo.",
+    "trap": "Šio lauko nepildykite",
+    "privacy": "Tai, ką parašote, naudojame tik MaskinGo tobulinti ir jums atsakyti. Daugiau <link>privatumo politikoje</link>.",
+    "send": "Siųsti pasiūlymą",
+    "sending": "Siunčiama …",
+    "sentTitle": "Ačiū už pasiūlymą!",
+    "sentText": "Jį gavome ir perskaitysime. Jei nurodėte el. paštą, atsakysime ten.",
+    "errors": {
+      "kindInvalid": "Pasirinkite, apie ką pasiūlymas.",
+      "messageRequired": "Parašykite savo pasiūlymą.",
+      "messageTooLong": "Pasiūlymas gali būti daugiausia 2000 simbolių.",
+      "nameTooLong": "Vardas gali būti daugiausia 100 simbolių.",
+      "emailInvalid": "Įrašykite tinkamą el. pašto adresą, pvz. vardas@imone.no.",
+      "tooMany": "Per trumpą laiką išsiųsta daug pasiūlymų. Bandykite po valandos.",
+      "unknown": "Pasiūlymas neišsiųstas. Bandykite šiek tiek vėliau."
+    }
   }
 }
