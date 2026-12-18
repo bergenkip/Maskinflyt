@@ -234,7 +234,10 @@
     "billingLink": "Åpne abonnementet",
     "pageTitle": "Firmaets side",
     "pageLead": "En offentlig side der kundene ser hva dere gjør, hvor dere jobber og hvordan de når dere.",
-    "pageLink": "Åpne firmaets side"
+    "pageLink": "Åpne firmaets side",
+    "feedbackTitle": "Forslag til forbedringer",
+    "feedbackLead": "Mangler noe, eller virker noe tungvint? Si fra, så gjør vi MaskinGo bedre.",
+    "feedbackLink": "Send et forslag"
   },
   "Team": {
     "title": "Team",
@@ -468,7 +471,8 @@
     "linksLabel": "Lenker",
     "pricing": "Priser",
     "directory": "Finn et firma",
-    "guides": "Guider"
+    "guides": "Guider",
+    "feedback": "Forslag"
   },
   "Mfa": {
     "verifyTitle": "Bekreft at det er deg",
@@ -2910,5 +2914,37 @@
     "chartDay": "Dag",
     "chartHours": "Timer",
     "dayLabel": "Arbeid denne dagen"
+  },
+  "Feedback": {
+    "metaTitle": "Forslag til forbedringer | MaskinGo",
+    "metaDescription": "Fortell oss hva MaskinGo bør gjøre bedre: nye funksjoner, ting som er tungvinte eller noe som ikke virker.",
+    "title": "Forslag til forbedringer",
+    "lead": "Hva bør MaskinGo gjøre bedre? Ny funksjon, noe som er tungvint, eller noe som ikke virker: vi leser alt som kommer inn.",
+    "kind": "Hva gjelder det?",
+    "kinds": {
+      "idea": "Ny idé",
+      "problem": "Noe virker ikke",
+      "other": "Annet"
+    },
+    "message": "Ditt forslag",
+    "messageHint": "Beskriv gjerne hvor i MaskinGo det gjelder, og hvorfor det ville hjulpet deg. Høyst 2000 tegn.",
+    "name": "Navn (valgfritt)",
+    "email": "E-post (valgfritt)",
+    "emailHint": "Bare hvis du vil ha svar.",
+    "trap": "Ikke fyll ut dette feltet",
+    "privacy": "Vi bruker det du skriver bare til å forbedre MaskinGo og svare deg. Les mer i <link>personvernerklæringen</link>.",
+    "send": "Send forslag",
+    "sending": "Sender …",
+    "sentTitle": "Takk for forslaget!",
+    "sentText": "Vi har fått det og leser det. Har du oppgitt e-post, svarer vi deg der.",
+    "errors": {
+      "kindInvalid": "Velg hva forslaget gjelder.",
+      "messageRequired": "Skriv forslaget ditt.",
+      "messageTooLong": "Forslaget kan være høyst 2000 tegn.",
+      "nameTooLong": "Navnet kan være høyst 100 tegn.",
+      "emailInvalid": "Skriv en gyldig e-postadresse, for eksempel navn@firma.no.",
+      "tooMany": "Det er sendt mange forslag på kort tid. Prøv igjen om en time.",
+      "unknown": "Forslaget ble ikke sendt. Prøv igjen litt senere."
+    }
   }
 }

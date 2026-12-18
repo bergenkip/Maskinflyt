@@ -34,6 +34,9 @@ export function SiteFooter() {
           <Link href="/priser" className={linkClass}>
             {t("pricing")}
           </Link>
+          <Link href="/forslag" className={linkClass}>
+            {t("feedback")}
+          </Link>
           <Link href="/personvern" className={linkClass}>
             {tLegal("footerPrivacy")}
           </Link>
