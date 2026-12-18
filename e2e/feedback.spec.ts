@@ -7,7 +7,8 @@ const texts = {
   lt: { title: "Pasiūlymai, kaip patobulinti", send: "Siųsti pasiūlymą", required: "Parašykite savo pasiūlymą.", sent: "Ačiū už pasiūlymą!" },
 } as const;
 
-// The suggestion form (Li, 2026-12-18): empty, with errors and sent, in every language and width.
+// The suggestion form (Li, 2026-12-18): empty and with errors in every language and width,
+// and sent (that part needs Supabase, so it runs in the e2e-auth CI job).
 for (const locale of locales) {
   test(`feedback form ${locale}`, async ({ browser, baseURL }) => {
     const { context, page } = await newPage(browser, baseURL!, locale);
@@ -22,7 +23,15 @@ for (const locale of locales) {
     await expect(main.getByText(t.required)).toBeVisible();
     await expect(main.locator("#feedback-message")).toHaveAttribute("aria-invalid", "true");
     await shootAllWidths(page, "feedback-errors", locale);
+    await context.close();
+  });
 
+  test(`feedback sent ${locale}`, async ({ browser, baseURL }) => {
+    test.skip(!process.env.NEXT_PUBLIC_SUPABASE_URL, "needs Supabase: run in the e2e-auth CI job");
+    const { context, page } = await newPage(browser, baseURL!, locale);
+    const t = texts[locale];
+    await page.goto("/forslag");
+    const main = page.getByRole("main");
     const message = `E2E ${locale} ${Date.now()}: vis ukenummer i kalenderen`;
     await main.locator('input[name="kind"][value="problem"]').check();
     await main.locator("#feedback-message").fill(message);
